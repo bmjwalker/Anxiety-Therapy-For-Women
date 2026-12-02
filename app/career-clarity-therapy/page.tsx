@@ -8,14 +8,14 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Career Clarity Therapy for Women | Jennifer Walker, LCSW",
+      "Career Clarity Therapy for Women in Atlanta, GA",
   },
   description:
     "You've built a successful career, so why does it feel wrong? Therapy for women in Atlanta, GA to untangle identity from job title and find direction.",
   alternates: { canonical: "https://anxietytherapyforwomen.com/career-clarity-therapy" },
   openGraph: {
     siteName: SITE_NAME,
-    title: "Career Clarity Therapy for Women | Jennifer Walker, LCSW",
+    title: "Career Clarity Therapy for Women in Atlanta, GA",
     description:
       "You've built a successful career, so why does it feel wrong? Therapy for women in Atlanta, GA to untangle identity from job title and find direction.",
     url: "https://anxietytherapyforwomen.com/career-clarity-therapy",
