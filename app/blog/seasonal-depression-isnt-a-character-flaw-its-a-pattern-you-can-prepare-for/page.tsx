@@ -4,11 +4,12 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Seasonal Depression Isn't a Character Flaw. It's a Pattern You Can Prepare For. | Jennifer Walker, LCSW",
+      "Seasonal Depression Isn't a Character Flaw | Jennifer Walker, LCSW",
   },
   description:
     "Seasonal depression follows a predictable pattern. Learn why starting therapy before the fall time change beats waiting until the holidays hit.",
@@ -33,6 +34,12 @@ export const metadata: Metadata = {
 export default function BlogPost7() {
   return (
     <>
+      <BlogPostingSchema
+        slug="seasonal-depression-isnt-a-character-flaw-its-a-pattern-you-can-prepare-for"
+        headline={"Seasonal Depression Isn't a Character Flaw. It's a Pattern You Can Prepare For."}
+        description={"Seasonal depression follows a predictable pattern. Learn why starting therapy before the fall time change beats waiting until the holidays hit."}
+        datePublished="2026-09-22"
+      />
       <Header />
       <main>
         {/* Hero */}
@@ -215,6 +222,12 @@ export default function BlogPost7() {
               </p>
               <p>You deserve to thrive, not just survive.</p>
             </div>
+
+            {/* Related */}
+            <p className="mt-10 text-sm text-dark/75 leading-relaxed">
+              Related: learn more about <a href="/burnout-anxiety-therapy" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">burnout and anxiety therapy for women</a>, or take the free 
+              <a href="/survival-role-quiz" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">Survival Role quiz</a> to see which pattern is keeping you stuck.
+            </p>
 
             {/* Author bio */}
             <div className="mt-14 pt-8 border-t border-cream-dark">

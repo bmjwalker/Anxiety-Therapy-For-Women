@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -33,6 +34,12 @@ export const metadata: Metadata = {
 export default function BlogPost5() {
   return (
     <>
+      <BlogPostingSchema
+        slug="the-real-reason-youre-exhausted-its-not-the-chores"
+        headline={"The Real Reason You're Exhausted: It's Not the Chores"}
+        description={"You can split the chores evenly and still be bone-tired. The real culprit is the mental load — the invisible labor of noticing, tracking, and anticipating that never turns off."}
+        datePublished="2026-06-19"
+      />
       <Header />
       <main>
         {/* Hero */}

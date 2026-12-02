@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
 export default function BlogPost4() {
   return (
     <>
+      <BlogPostingSchema
+        slug="why-high-performing-women-overthink"
+        headline={"Why High-Performing Women Overthink (and How to Break the Cycle)"}
+        description={"Your brain won't turn off at night — you're not broken, you're stuck in a high-achiever thought pattern. Learn why, and 3 ways to quiet the spiral."}
+        datePublished="2025-08-24"
+      />
       <Header />
       <main>
         {/* Hero */}

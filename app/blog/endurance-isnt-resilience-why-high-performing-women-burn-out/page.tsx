@@ -6,13 +6,14 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 const IMAGE_DIR = "/images/blog/endurance-isnt-resilience";
 
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Endurance Isn’t Resilience: Why High-Performing Women Burn Out Even When Support Exists | Jennifer Walker, LCSW",
+      "Endurance Isn’t Resilience: Why High-Performing Women Burn Out",
   },
   description:
     "Most women have support at work but don’t use it. A therapist explains why high-performing women burn out while still engaged — and what endurance is costing you.",
@@ -104,6 +105,13 @@ const sources = [
 export default function BlogPost9() {
   return (
     <>
+      <BlogPostingSchema
+        slug="endurance-isnt-resilience-why-high-performing-women-burn-out"
+        headline={"Endurance Isn't Resilience: Why High-Performing Women Burn Out Even When Support Exists"}
+        description={"Most women have support at work but don’t use it. A therapist explains why high-performing women burn out while still engaged — and what endurance is costing you."}
+        datePublished="2026-11-09"
+        image="/images/blog/endurance-isnt-resilience/resilience-vs-endurance.png"
+      />
       <Header />
       <main>
         {/* Hero */}
@@ -314,6 +322,12 @@ export default function BlogPost9() {
                 ))}
               </ul>
             </div>
+
+            {/* Related */}
+            <p className="mt-10 text-sm text-dark/75 leading-relaxed">
+              Related: learn more about <a href="/burnout-anxiety-therapy" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">burnout and anxiety therapy for women</a>, or take the free 
+              <a href="/survival-role-quiz" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">Survival Role quiz</a> to see which pattern is keeping you stuck.
+            </p>
 
             {/* Author bio */}
             <div className="mt-14 pt-8 border-t border-cream-dark flex items-start gap-5">

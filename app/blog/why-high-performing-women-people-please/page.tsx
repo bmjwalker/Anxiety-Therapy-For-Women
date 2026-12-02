@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -29,6 +30,12 @@ export const metadata: Metadata = {
 export default function BlogPost8() {
   return (
     <>
+      <BlogPostingSchema
+        slug="why-high-performing-women-people-please"
+        headline={"Why High-Performing Women Say What Others Want to Hear (And What's Really Happening Beneath the Surface)"}
+        description={"You know how to read a room and keep everyone around you comfortable — even when it costs you something real. Here's what that pattern actually is, and why it isn't a character flaw."}
+        datePublished="2026-06-03"
+      />
       <Header />
       <main>
         {/* Hero */}
@@ -260,6 +267,12 @@ export default function BlogPost8() {
                 You have spent a long time making sure everyone else is comfortable. You deserve a space where you get to be the one who is fully known.
               </p>
             </div>
+
+            {/* Related */}
+            <p className="mt-10 text-sm text-dark/75 leading-relaxed">
+              Related: learn more about <a href="/high-performing-women-therapy" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">therapy for high-performing women</a>, or take the free 
+              <a href="/survival-role-quiz" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">Survival Role quiz</a> to see which pattern is keeping you stuck.
+            </p>
 
             {/* Author bio */}
             <div className="mt-14 pt-8 border-t border-cream-dark flex items-start gap-5">

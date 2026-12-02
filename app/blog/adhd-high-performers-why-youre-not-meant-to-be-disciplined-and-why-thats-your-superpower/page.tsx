@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
 export default function BlogPost3() {
   return (
     <>
+      <BlogPostingSchema
+        slug="adhd-high-performers-why-youre-not-meant-to-be-disciplined-and-why-thats-your-superpower"
+        headline={"ADHD High Performers: Why You're Not Meant to Be \"Disciplined\" (And Why That's Your Superpower)"}
+        description={"Traditional productivity systems weren't built for the ADHD brain. Learn how to work with your dopamine-driven motivation instead of against it."}
+        datePublished="2025-11-09"
+      />
       <Header />
       <main>
         {/* Hero */}
