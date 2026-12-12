@@ -40,7 +40,7 @@ export default function BlogPost6() {
           <div className="section-container max-w-3xl">
             <a
               href="/blog"
-              className="inline-flex items-center gap-1.5 text-sm text-brand font-medium mb-8 hover:text-brand-dark transition-colors"
+              className="flex w-fit items-center gap-1.5 text-sm text-brand font-medium mb-3 hover:text-brand-dark transition-colors"
             >
               ← Back to Blog
             </a>

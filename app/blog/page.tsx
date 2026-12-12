@@ -8,6 +8,15 @@ import { ArrowRight, Calendar } from "lucide-react";
 
 const posts = [
   {
+    slug: "why-self-care-isnt-fixing-your-burnout",
+    category: "Anxiety & Burnout",
+    title: "Why Self-Care Isn’t Fixing Your Burnout (And What Has to Come First)",
+    date: "December 12, 2026",
+    readTime: "6 min read",
+    excerpt:
+      "Journaling and meditation can’t outpace an impossible load. A therapist explains why burnout is a load problem and what has to change first.",
+  },
+  {
     slug: "endurance-isnt-resilience-why-high-performing-women-burn-out",
     category: "Anxiety & Burnout",
     title: "Endurance Isn’t Resilience: Why High-Performing Women Burn Out Even When Support Exists",
