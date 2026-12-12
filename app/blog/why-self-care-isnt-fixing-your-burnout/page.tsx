@@ -32,6 +32,9 @@ export const metadata: Metadata = {
   },
 };
 
+// "Put Something Down" companion song (https://youtu.be/Z5PMIBy1zr0)
+const YOUTUBE_VIDEO_ID = "Z5PMIBy1zr0";
+
 const headingFont = { fontFamily: "var(--font-cormorant), Georgia, serif" };
 const h2ClassName = "text-2xl md:text-3xl font-normal text-dark mt-6 mb-1";
 const linkClassName =
@@ -341,6 +344,25 @@ export default function WhySelfCareIsntFixingYourBurnoutPost() {
               <p>
                 Coping strategies are for recovery. They were never meant to make up for an impossible load.
               </p>
+
+              <h2 className={h2ClassName} style={headingFont}>
+                Listen while you reflect
+              </h2>
+              <p>
+                “Put Something Down” is the companion song from the Not Just Tired series. Let it play while you
+                sit with the questions below.
+              </p>
+              <div className="relative w-full aspect-video overflow-hidden rounded-lg bg-dark/5">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_VIDEO_ID}`}
+                  title="Put Something Down, companion song from the Not Just Tired series"
+                  className="absolute inset-0 h-full w-full"
+                  loading="lazy"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
 
               <h2 className={h2ClassName} style={headingFont}>
                 Questions to sit with
