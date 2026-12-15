@@ -107,12 +107,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/reset-circle`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
       url: `${baseUrl}/career-burnout-clarity`,
       lastModified: new Date(),
       changeFrequency: "monthly",

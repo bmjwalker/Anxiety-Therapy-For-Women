@@ -270,7 +270,7 @@ export default function BlogPost8() {
 
             {/* Related */}
             <p className="mt-10 text-sm text-dark/75 leading-relaxed">
-              Related: learn more about <a href="/high-performing-women-therapy" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">therapy for high-performing women</a>, or take the free 
+              Related: learn more about <a href="/high-performing-women-therapy" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">therapy for high-performing women</a>, or take the free{" "}
               <a href="/survival-role-quiz" className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors">Survival Role quiz</a> to see which pattern is keeping you stuck.
             </p>
 

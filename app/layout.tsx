@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         url: "/headshot.jpg",
         width: 800,
         height: 1000,
-        alt: "Jennifer Walker, LCSW — Anxiety Therapist for Women in Georgia & Florida",
+        alt: "Jennifer Walker, LCSW — anxiety and burnout therapist for women in Atlanta, GA",
       },
     ],
   },
