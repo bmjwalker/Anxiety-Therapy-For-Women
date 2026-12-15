@@ -118,6 +118,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/journal`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
 
     // Blog index
     {
@@ -128,6 +134,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     // Blog posts
+    {
+      url: `${baseUrl}/blog/why-self-care-isnt-fixing-your-burnout`,
+      lastModified: new Date("2026-12-12"),
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
     {
       url: `${baseUrl}/blog/endurance-isnt-resilience-why-high-performing-women-burn-out`,
       lastModified: new Date("2026-11-09"),
