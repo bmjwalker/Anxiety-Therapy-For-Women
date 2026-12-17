@@ -24,7 +24,6 @@ const siteSchema = {
         "Telehealth therapy for high-performing women in Georgia and Florida, specializing in anxiety, burnout, perfectionism, and chronic stress. Based in Atlanta, GA.",
       "logo": "https://anxietytherapyforwomen.com/logo.png",
       "image": "https://anxietytherapyforwomen.com/logo.png",
-      "serviceType": ["Mental Health Service", "Psychotherapy"],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Atlanta",
