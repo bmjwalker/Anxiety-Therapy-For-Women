@@ -75,6 +75,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-2.5 text-sm text-cream/85">
               {[
                 { label: "Anxiety & Burnout Therapy", href: "/burnout-anxiety-therapy" },
+                { label: "Anxiety Therapy in Atlanta", href: "/anxiety-therapy-atlanta" },
                 { label: "Career Clarity Therapy", href: "/career-clarity-therapy" },
                 { label: "Life Transitions Therapy", href: "/life-transitions-therapy" },
                 { label: "High-Performing Professional Women Therapy", href: "/high-performing-women-therapy" },
@@ -157,7 +158,7 @@ export default function Footer() {
           {/* Legal links + copyright */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/70">
             <div className="flex flex-col gap-0.5 text-center sm:text-left">
-              <p>© {new Date().getFullYear()} JK Walker, LLC. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} J&amp;K Walker, LLC. All rights reserved.</p>
               <p>Practicing as Jennifer Walker, LCSW.</p>
             </div>
             <div className="flex items-center gap-4">

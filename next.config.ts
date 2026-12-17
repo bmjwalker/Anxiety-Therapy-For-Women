@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/blog/archive/anxiety-therapy-near-me",
-        destination: "/burnout-anxiety-therapy",
+        destination: "/anxiety-therapy-atlanta",
         permanent: true,
       },
       {
@@ -112,7 +112,7 @@ const nextConfig: NextConfig = {
       // Indexed by Google but 404ing — old direct-slug URLs; content is preserved under /blog/archive
       {
         source: "/anxiety-therapy-near-me",
-        destination: "/burnout-anxiety-therapy",
+        destination: "/anxiety-therapy-atlanta",
         permanent: true,
       },
       {

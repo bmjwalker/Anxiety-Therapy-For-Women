@@ -262,6 +262,16 @@ export default function TherapyServices({
             ))}
           </div>
 
+          <p className="text-sm text-dark/80 mb-10">
+            Live in metro Atlanta?{" "}
+            <a
+              href="/anxiety-therapy-atlanta"
+              className="inline-flex items-center gap-1.5 text-brand font-medium hover:text-brand-dark transition-colors"
+            >
+              Anxiety Therapy for Women in Atlanta, GA <ArrowRight size={14} />
+            </a>
+          </p>
+
           <a
             href={BOOKING_URL}
             target="_blank"
