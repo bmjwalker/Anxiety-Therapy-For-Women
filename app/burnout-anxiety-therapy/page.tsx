@@ -8,14 +8,14 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Burnout & Anxiety Therapy for Women | Jennifer Walker, LCSW",
+      "Burnout & Anxiety Therapy for Women in Atlanta, GA",
   },
   description:
     "Exhausted and stuck in survival mode? Virtual burnout and anxiety therapy for high-performing professional women in Atlanta and across Georgia.",
   alternates: { canonical: "https://anxietytherapyforwomen.com/burnout-anxiety-therapy" },
   openGraph: {
     siteName: SITE_NAME,
-    title: "Burnout & Anxiety Therapy for Women | Jennifer Walker, LCSW",
+    title: "Burnout & Anxiety Therapy for Women in Atlanta, GA",
     description:
       "Exhausted and stuck in survival mode? Virtual burnout and anxiety therapy for high-performing professional women in Atlanta and across Georgia.",
     url: "https://anxietytherapyforwomen.com/burnout-anxiety-therapy",

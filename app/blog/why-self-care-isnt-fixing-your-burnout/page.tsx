@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 const description =
   "Journaling and meditation can’t outpace an impossible load. A therapist explains why burnout is a load problem and what has to change first.";
@@ -12,7 +13,7 @@ const description =
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Why Self-Care Isn’t Fixing Your Burnout (And What Has to Come First) | Jennifer Walker, LCSW",
+      "Why Self-Care Isn’t Fixing Your Burnout | Jennifer Walker, LCSW",
   },
   description,
   alternates: {
@@ -106,6 +107,12 @@ const sources = [
 export default function WhySelfCareIsntFixingYourBurnoutPost() {
   return (
     <>
+      <BlogPostingSchema
+        slug="why-self-care-isnt-fixing-your-burnout"
+        headline={"Why Self-Care Isn’t Fixing Your Burnout (And What Has to Come First)"}
+        description={description}
+        datePublished="2026-12-12"
+      />
       <Header />
       <main>
         {/* Hero */}
@@ -337,7 +344,8 @@ export default function WhySelfCareIsntFixingYourBurnoutPost() {
                 Where coping tools fit
               </h2>
               <p>
-                Once there’s a little room, the tools start working the way they’re meant to. Journaling helps
+                Once there’s a little room, the tools start working the way they’re meant to.{" "}
+                <a href="/journal" className={linkClassName}>Journaling</a> helps
                 you notice patterns instead of documenting survival. Rest becomes recovery instead of a short
                 pause before the next push.
               </p>
@@ -409,6 +417,13 @@ export default function WhySelfCareIsntFixingYourBurnoutPost() {
                 ))}
               </ul>
             </div>
+
+            {/* Related */}
+            <p className="mt-10 text-sm text-dark/75 leading-relaxed">
+              Related: learn more about{" "}
+              <a href="/burnout-anxiety-therapy" className={linkClassName}>burnout and anxiety therapy for women</a>, or take the free{" "}
+              <a href="/survival-role-quiz" className={linkClassName}>Survival Role quiz</a> to see which pattern is keeping you stuck.
+            </p>
 
             {/* Author bio */}
             <div className="mt-14 pt-8 border-t border-cream-dark flex items-start gap-5">

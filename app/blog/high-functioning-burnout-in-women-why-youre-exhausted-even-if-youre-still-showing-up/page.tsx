@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
 export default function BlogPost2() {
   return (
     <>
+      <BlogPostingSchema
+        slug="high-functioning-burnout-in-women-why-youre-exhausted-even-if-youre-still-showing-up"
+        headline={"High-Functioning Burnout in Women: Why You're Exhausted Even If You're Still Showing Up"}
+        description={"You're meeting every deadline and holding it together — and completely depleted inside. Learn the signs of high-functioning burnout and what to do about it."}
+        datePublished="2026-04-25"
+      />
       <Header />
       <main>
         {/* Hero */}
