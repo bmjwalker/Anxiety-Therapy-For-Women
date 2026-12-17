@@ -48,6 +48,7 @@ export default function Footer() {
                 { label: "Therapy Services", href: "/#services" },
                 { label: "Groups", href: "/groups" },
                 { label: "Clinical Supervision", href: "/supervision" },
+                { label: "Speaking", href: "/speaking" },
                 { label: "Resources", href: "/resources" },
                 { label: "FAQ", href: "/faqs" },
                 { label: "Blog", href: "/blog" },
