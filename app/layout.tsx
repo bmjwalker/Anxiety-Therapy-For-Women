@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter, Jost } from "next/font/google";
 import "./globals.css";
 import { SITE_NAME } from "@/lib/site";
+import SiteSchema from "@/components/seo/SiteSchema";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -98,7 +99,10 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${inter.variable} ${jost.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col antialiased">{children}</body>
+      <body className="min-h-full flex flex-col antialiased">
+        <SiteSchema />
+        {children}
+      </body>
     </html>
   );
 }
