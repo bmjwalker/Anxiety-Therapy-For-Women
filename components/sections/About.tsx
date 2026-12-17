@@ -1,7 +1,12 @@
 import Image from "next/image";
 import { BOOKING_URL } from "@/lib/booking";
 
-export default function About() {
+export default function About({
+  showSpeakingLink = false,
+}: {
+  // Adds the speaking sentence after the supervision one. Only the /about page turns it on.
+  showSpeakingLink?: boolean;
+}) {
   return (
     <section id="about" className="section-padding" style={{ backgroundColor: "#F4F1EE" }}>
       <div className="section-container">
@@ -61,8 +66,8 @@ export default function About() {
             <div className="space-y-5 text-dark/80 text-base leading-relaxed">
               <p>
                 Finding the right therapist is important yet can feel intimidating. I remember my
-                first time picking a therapist — I was like: <em>"Where do I even start? Will they
-                understand me? What if it&rsquo;s awkward? What if I don&rsquo;t like them?"</em> The process can
+                first time picking a therapist — I was like: <em>&ldquo;Where do I even start? Will they
+                understand me? What if it&rsquo;s awkward? What if I don&rsquo;t like them?&rdquo;</em> The process can
                 feel overwhelming, especially when you&rsquo;re already navigating challenges that brought
                 you to therapy in the first place. It&rsquo;s a vulnerable step, and it takes courage to
                 explore this path.
@@ -118,6 +123,19 @@ export default function About() {
                   Learn more about clinical supervision
                 </a>
                 .
+                {showSpeakingLink && (
+                  <>
+                    {" "}I also speak to organizations about burnout and anxiety in high-performing
+                    women.{" "}
+                    <a
+                      href="/speaking"
+                      className="text-brand underline underline-offset-2 hover:text-brand-dark transition-colors"
+                    >
+                      Learn more about speaking
+                    </a>
+                    .
+                  </>
+                )}
               </p>
             </div>
 

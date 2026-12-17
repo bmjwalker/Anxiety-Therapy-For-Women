@@ -72,7 +72,7 @@ export default function AboutPage() {
             </h1>
           </div>
         </section>
-        <About />
+        <About showSpeakingLink />
         <section className="section-padding bg-white">
           <div className="section-container">
             <div className="flex items-center gap-3 mb-4">
