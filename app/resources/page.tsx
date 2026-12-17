@@ -4,8 +4,41 @@ import { BookOpen, Briefcase, CalendarDays, ExternalLink, Heart, Scale, ShieldCh
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Resources from "@/components/sections/Resources";
-import BurnoutGuideContent from "@/components/sections/BurnoutGuide";
+import { BURNOUT_GUIDE_URL } from "@/components/sections/BurnoutGuide";
 import { SITE_NAME } from "@/lib/site";
+
+type FreeDownload = {
+  label: string;
+  title: string;
+  description: string;
+  url?: string;
+};
+
+const freeDownloads: FreeDownload[] = [
+  {
+    label: "Guide · PDF",
+    title: "Burnout Reflection Guide",
+    description:
+      "A guided workbook to help you spot burnout patterns, understand your triggers, and take your first steps toward recovery.",
+    url: BURNOUT_GUIDE_URL,
+  },
+  {
+    label: "Toolkit · PDF",
+    title: "Interrupting the Loop",
+    description:
+      "Eight ways to step out of overthinking when your mind replays the same conversation on repeat.",
+  },
+  {
+    label: "Tracker · PDF",
+    title: "Monthly Thought Tracker",
+    description: "Notice which thoughts keep showing up, and when, over a full month.",
+  },
+  {
+    label: "Tool · PDF",
+    title: "Emotional Wellness Compass",
+    description: "Name what you're feeling and whether your need is met, not met, or still unclear.",
+  },
+];
 
 export const metadata: Metadata = {
   title: {
@@ -108,6 +141,98 @@ export default function ResourcesPage() {
             </div>
           </div>
         </section>
+
+        {/* Free Downloads */}
+        <section id="free" className="scroll-mt-24 py-20 md:py-24" style={{ backgroundColor: "#E9ECE9" }}>
+          <div className="section-container">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div>
+                <h2
+                  className="text-4xl md:text-5xl leading-tight"
+                  style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 500, color: "#3E4C4F" }}
+                >
+                  Free Downloads
+                </h2>
+                <p className="text-base mt-2 max-w-xl" style={{ color: "#4A5557" }}>
+                  Printable tools from my practice. Click any download and it comes straight to your
+                  inbox.
+                </p>
+              </div>
+              <span
+                className="text-2xl"
+                style={{ fontFamily: "var(--font-dancing), cursive", color: "#57686B" }}
+              >
+                Start here.
+              </span>
+            </div>
+
+            <div
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-0 mt-10"
+              style={{ borderTop: "1px solid #C9CFCB" }}
+            >
+              {freeDownloads.map((item) => (
+                <div
+                  key={item.title}
+                  className="flex flex-col gap-3 py-8"
+                  style={{ borderBottom: "1px solid #C9CFCB" }}
+                >
+                  <span
+                    className="text-xs font-semibold uppercase tracking-widest"
+                    style={{ color: "#57686B" }}
+                  >
+                    {item.label}
+                  </span>
+                  <h3
+                    className="text-[28px] leading-tight"
+                    style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontWeight: 600, color: "#3E4C4F" }}
+                  >
+                    {item.title}
+                  </h3>
+                  <p className="text-sm flex-grow" style={{ color: "#4A5557" }}>
+                    {item.description}
+                  </p>
+                  {item.url ? (
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="self-start text-sm font-semibold pb-0.5"
+                      style={{ color: "#57686B", borderBottom: "2px solid #CAAF99" }}
+                    >
+                      Get it free →<span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  ) : (
+                    <span className="text-sm font-semibold" style={{ color: "#815E45" }}>
+                      Coming soon
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-4 mt-12">
+              <span
+                className="text-2xl"
+                style={{ fontFamily: "var(--font-cormorant), Georgia, serif", color: "#3E4C4F" }}
+              >
+                Not sure where to start?
+              </span>
+              <span style={{ color: "#4A5557" }}>
+                Take the 2-minute quiz: Which Survival Role Is Keeping You Stuck?
+              </span>
+              <a
+                href="https://w48bpx2y2ic.typeform.com/to/zBGT9y6e"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-semibold pb-0.5"
+                style={{ color: "#57686B", borderBottom: "2px solid #CAAF99" }}
+              >
+                Take the quiz →<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <div id="crisis" className="scroll-mt-24">
           <Resources onResourcesPage />
         </div>
@@ -423,15 +548,6 @@ export default function ResourcesPage() {
               >
                 Therapy for High-Performing Women
               </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* Free Download — Burnout Reflection Guide */}
-        <section className="section-padding" style={{ backgroundColor: "#4A7C7E" }}>
-          <div className="section-container">
-            <div className="max-w-xl mx-auto flex flex-col items-center gap-4 text-center">
-              <BurnoutGuideContent headingLevel="h2" heading="Free Burnout Reflection Guide" showSubtitle={false} />
             </div>
           </div>
         </section>

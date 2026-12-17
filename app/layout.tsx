@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter, Jost } from "next/font/google";
+import { Cormorant_Garamond, Dancing_Script, Inter, Jost } from "next/font/google";
 import "./globals.css";
 import { SITE_NAME } from "@/lib/site";
 import SiteSchema from "@/components/seo/SiteSchema";
@@ -9,6 +9,13 @@ const cormorant = Cormorant_Garamond({
   weight: ["300", "400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
+  display: "swap",
+});
+
+const dancing = Dancing_Script({
+  subsets: ["latin"],
+  weight: ["500"],
+  variable: "--font-dancing",
   display: "swap",
 });
 
@@ -97,7 +104,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${inter.variable} ${jost.variable} h-full`}
+      className={`${cormorant.variable} ${dancing.variable} ${inter.variable} ${jost.variable} h-full`}
     >
       <body className="min-h-full flex flex-col antialiased">
         <SiteSchema />
