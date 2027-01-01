@@ -18,7 +18,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getArchivedPostBySlug(slug);
-  const title = post ? `${post.title} | Jennifer Walker, LCSW` : "Archived Blog Post";
+  // Google shows about 60 characters of a title, so the name suffix is added only when it fits.
+  const suffixed = post ? `${post.title} | Jennifer Walker, LCSW` : "";
+  const title = post ? (suffixed.length <= 60 ? suffixed : post.title) : "Archived Blog Post";
   const description = post?.summary ?? "Archived article preserved on the new site after the legacy domain retirement.";
   const url = `https://anxietytherapyforwomen.com/blog/archive/${slug}`;
 

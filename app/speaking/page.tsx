@@ -6,7 +6,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
 
 const PAGE_TITLE =
-  "Speaker on Burnout & Anxiety in High-Performing Women | Jennifer Walker, LCSW";
+  "Burnout & Anxiety Speaker for Women | Jennifer Walker, LCSW";
 const PAGE_DESCRIPTION =
   "Jennifer Walker, LCSW, speaks to organizations, conferences, and universities about burnout, anxiety, and what high-performing women need to lead without running on empty.";
 const PAGE_URL = "https://anxietytherapyforwomen.com/speaking";
