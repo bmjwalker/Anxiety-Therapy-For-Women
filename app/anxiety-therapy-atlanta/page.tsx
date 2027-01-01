@@ -7,7 +7,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
 
 const PAGE_TITLE =
-  "Anxiety Therapist in Atlanta, GA | Online Therapy for Women | Jennifer Walker, LCSW";
+  "Anxiety Therapist in Atlanta, GA | Online Therapy for Women";
 const PAGE_DESCRIPTION =
   "Online anxiety therapy for high-performing women in Atlanta, GA. Secure video sessions across Georgia and Florida with Jennifer Walker, LCSW.";
 const PAGE_URL = "https://anxietytherapyforwomen.com/anxiety-therapy-atlanta";
@@ -186,9 +186,19 @@ export default function AnxietyTherapyAtlantaPage() {
               </p>
               <p className="text-base text-dark/70 mb-8 leading-relaxed">
                 The problem is that your body can&rsquo;t tell the difference between a real threat
-                and a full inbox. When you live in survival mode long enough, overthinking,
-                perfectionism, and people-pleasing stop feeling like choices. They feel like who
-                you are.
+                and a full inbox. When you live in{" "}
+                <a href="/burnout-anxiety-therapy" className={inlineLinkClass}>
+                  survival mode
+                </a>{" "}
+                long enough,{" "}
+                <a href="/blog/why-high-performing-women-overthink" className={inlineLinkClass}>
+                  overthinking
+                </a>
+                , perfectionism, and{" "}
+                <a href="/blog/why-high-performing-women-people-please" className={inlineLinkClass}>
+                  people-pleasing
+                </a>{" "}
+                stop feeling like choices. They feel like who you are.
               </p>
               <div className="p-6 rounded-2xl bg-white border border-cream-dark">
                 <p

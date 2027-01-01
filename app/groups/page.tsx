@@ -7,14 +7,14 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Burnout Recovery Group | Psychoeducational Support for Women | Jennifer Walker, LCSW",
+      "Burnout Recovery Group for Women | Atlanta, GA",
   },
   description:
     "Structured burnout recovery groups for high-performing women. Small cohorts and weekly virtual sessions, led from Atlanta, GA. Open to women in any state.",
   alternates: { canonical: "https://anxietytherapyforwomen.com/groups" },
   openGraph: {
     siteName: SITE_NAME,
-    title: "Burnout Recovery Group for Women | Jennifer Walker, LCSW | Atlanta, GA",
+    title: "Burnout Recovery Group for Women | Atlanta, GA",
     description:
       "Structured burnout recovery groups for high-performing women. Small cohorts and weekly virtual sessions, led from Atlanta, GA. Open to women in any state.",
     url: "https://anxietytherapyforwomen.com/groups",
