@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SITE_NAME } from "@/lib/site";
+import BlogPostingSchema from "@/components/BlogPostingSchema";
 
 export const metadata: Metadata = {
   title: {
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
 export default function BlogPost1() {
   return (
     <>
+      <BlogPostingSchema
+        slug="the-science-of-burnout-what-the-research-actually-says-and-why-youre-not-just-tired"
+        headline={"The Science of Burnout: What the Research Actually Says (And Why You're Not Just \"Tired\")"}
+        description={"Burnout is a clinical condition affecting over 50% of U.S. workers — not a personal failure. Learn what the research actually says and how it changes everything about recovery."}
+        datePublished="2026-05-15"
+      />
       <Header />
       <main>
         {/* Hero */}

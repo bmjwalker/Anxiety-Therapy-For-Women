@@ -186,6 +186,12 @@ const nextConfig: NextConfig = {
         destination: "/blog/archive/change-your-perspective-to-change-your-life",
         permanent: true,
       },
+      // Reset Circle is no longer offered (retired Oct 2026)
+      {
+        source: "/reset-circle",
+        destination: "/groups",
+        permanent: true,
+      },
       // Consolidated pages — content fully covered elsewhere, no legacy history
       {
         source: "/services",

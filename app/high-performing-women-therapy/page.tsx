@@ -8,14 +8,14 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Therapy for High-Performing Women | Jennifer Walker, LCSW",
+      "Therapy for High-Performing, High-Achieving Women | Atlanta, GA",
   },
   description:
     "Therapy for driven professional women navigating perfectionism, people-pleasing, and burnout. Virtual sessions in Atlanta and across Georgia.",
   alternates: { canonical: "https://anxietytherapyforwomen.com/high-performing-women-therapy" },
   openGraph: {
     siteName: SITE_NAME,
-    title: "Therapy for High-Performing Women | Jennifer Walker, LCSW",
+    title: "Therapy for High-Performing, High-Achieving Women | Atlanta, GA",
     description:
       "Therapy for driven professional women navigating perfectionism, people-pleasing, and burnout. Virtual sessions in Atlanta and across Georgia.",
     url: "https://anxietytherapyforwomen.com/high-performing-women-therapy",
